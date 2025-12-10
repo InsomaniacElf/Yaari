@@ -2,7 +2,7 @@
 
 A management system that helps users manage their skincare inventory, track product expiry dates, analyze ingredients and their skin type for personalized routines and product recommendations.
 
-[![Watch Demo](./Documentation/Demo/demo.gif)](./Documentation/Demo/demo.mp4)
+![Watch Demo](./Documentation/Demo/demo.gif)
 
 
 ## Table of Contents
